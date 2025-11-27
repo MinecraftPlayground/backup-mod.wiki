@@ -4,11 +4,13 @@ You can customize the behavior of the backup mod by changing the config file.
 This is an example on how the config file could look like:
 ```yml
 path: "./server_backups"
-schedule:
-
+schedule: "0 */6 * * *"
 files:
+  include:
+    - "world/*"
+    - "config/*"
   exclude:
-    - server.jar
+    - "server.jar"
 ```
 
 ## `path`
@@ -19,7 +21,9 @@ Path to the folder where backup files should be saved. This can be both, an abso
 <br>
 
 ## `schedule`
-Specify on what `cron` schedule the server should make updates.
+- default: `"0 * * * *"`
+
+Specify on what `cron` schedule the server should make updates. By default every hour.
 
 <br>
 
@@ -36,21 +40,39 @@ Specify paths that should be excluded from the backup. This is a relative path t
 > [!NOTE]
 > - Excluded paths have a HIGHER precedence than paths included, `exclude` will win over `include` if a path is matched in both `include` and `exclude`.
 > - The `session.lock` file inside the `world` folder will always be excluded.
-> - The folder specified for `path` will always be excluded. This prevents the mod from backing up its own backups.
+> - The folder specified for `path` will always be excluded. This prevents the server from backing up its own backups.
 
-## `compression`
+<br>
 
-### `level`
+## `archive`
+### `compressionLevel`
+- default: `1`
+
+Specify the compression level to use when compressing ZIP files. This does only affect ZIP compression.
 
 ### `format`
+- default: `"ZIP"`
+- possible values: `"ZIP"`, `"TAR"`
+
+Specify what format to use when compressing files.
+
+### `maxKeep`
+- default: `5`
+- disable by setting: `0`
+
+Specify how many backups to keep at maximum. If a new backup is created, which exceeds the keep maximum, the oldest backup gets removed. Setting the `maxKeep` to `0` will disable this function.
+
+### `maxAge`
+
+<br>
+
+## `maxFolderSize`
+
+<br>
 
 ## `notify`
 
-## `backupsToKeep`
-
-## `maxAge`
-
-## `maxFolderSize`
+<br>
 
 ## `doBackupOn:`
 
