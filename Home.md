@@ -1,2 +1,2 @@
-- [Commands](./commands)
-- [Configuration](./configuration)
+- [Commands](./Commands)
+- [Configuration](./Configuration)
