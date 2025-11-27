@@ -78,6 +78,6 @@ Specify how many backups to keep at maximum. If a new backup is created, which e
 
 ### `schedule`
 
-### `doBackupsOnEmptyServer` -> `noPlayersOnline`
+### `noPlayersOnline`
 
-### `shutdownBackup` -> `shutdown`
+### `shutdown`
