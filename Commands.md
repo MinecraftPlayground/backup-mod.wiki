@@ -1,7 +1,7 @@
 # `/backup <operation>`
 
 ## `create [<comment>]`
-Start a new backup.
+Create a new backup.
 
 #### Example
 > You can add an optional comment to the backup.
