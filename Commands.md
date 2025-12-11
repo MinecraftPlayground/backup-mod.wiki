@@ -4,6 +4,11 @@ Get help about all commands.
 
 <br>
 
+## `reload`
+Reload the configuration.
+
+<br>
+
 ## `create [<comment>]`
 Create a new backup.
 
