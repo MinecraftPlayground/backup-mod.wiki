@@ -1,11 +1,11 @@
 # `/backup <operation>`
 
-## `start [<comment>]`
+## `create [<comment>]`
 Start a new backup.
 
 #### Example
 > You can add an optional comment to the backup.
-`/backup start "House is done!"`
+`/backup create "House is done!"`
 
 <br>
 
