@@ -1,4 +1,8 @@
 # `/backup <operation>`
+## `help`
+Get help about all commands.
+
+<br>
 
 ## `create [<comment>]`
 Create a new backup.
