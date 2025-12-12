@@ -26,6 +26,14 @@ Restore a backup.
 
 <br>
 
+## `[delete] <name>`
+Delete a backup.
+
+### Example
+`/backup delete "2025.07.20_14-30-20.zip"`
+
+<br>
+
 ## `[abort]`
 Terminate the current action (ex. making a current backup or restoring a current backup).
 
@@ -82,11 +90,3 @@ Clicking on `[Copy to clipboard]` will copy the following to the clipboard (ex. 
 
 ## `[cleanup]`
 Start a cleanup procedure (deletes all old backups according to the config).
-
-<br>
-
-## `[delete] <name>`
-Delete a backup.
-
-### Example
-`/backup delete "2025.07.20_14-30-20.zip"`
