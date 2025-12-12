@@ -1,15 +1,15 @@
 # `/backup <operation>`
-## `help`
+## `[help]`
 Get help about all commands.
 
 <br>
 
-## `reload`
+## `[reload]`
 Reload the configuration.
 
 <br>
 
-## `create [<comment>]`
+## `[create] [<comment>]`
 Create a new backup.
 
 ### Example
@@ -18,7 +18,7 @@ Create a new backup.
 
 <br>
 
-## `restore (latest|<name>)`
+## `[restore] (latest|<name>)`
 Restore a backup.
 
 ### Example
@@ -26,12 +26,12 @@ Restore a backup.
 
 <br>
 
-## `abort`
+## `[abort]`
 Terminate the current action (ex. making a current backup or restoring a current backup).
 
 <br>
 
-## `list`
+## `[list]`
 Lists all available backups. Clicking on a backup will auto suggest the corresponding info command.
 
 ### Example
@@ -44,7 +44,7 @@ Clicking on `"2025.07.20_00-00-00.zip"` will auto suggest: `/backup info "2025.0
 
 <br>
 
-## `info <name>`
+## `[info] <name>`
 Get information about a backup. Clicking on `[Copy to clipboard]` will copy the information in the [configured format](##) to the clipboard. 
 
 ### Example
@@ -80,12 +80,12 @@ Clicking on `[Copy to clipboard]` will copy the following to the clipboard (ex. 
 
 <br>
 
-## `cleanup`
+## `[cleanup]`
 Start a cleanup procedure (deletes all old backups according to the config).
 
 <br>
 
-## `delete <name>`
+## `[delete] <name>`
 Delete a backup.
 
 ### Example
