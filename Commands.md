@@ -12,7 +12,7 @@ Reload the configuration.
 ## `create [<comment>]`
 Create a new backup.
 
-#### Example
+### Example
 > You can add an optional comment to the backup.
 `/backup create "House is done!"`
 
@@ -21,7 +21,7 @@ Create a new backup.
 ## `restore (latest|<name>)`
 Restore a backup.
 
-#### Example
+### Example
 `/backup restore latest` or `/backup restore "2025.07.20_14-30-20.zip"`
 
 <br>
@@ -34,7 +34,7 @@ Terminate the current action (ex. making a current backup or restoring a current
 ## `list`
 Lists all available backups. Clicking on a backup will auto suggest the corresponding info command.
 
-#### Example
+### Example
 `/backup list` outputs:
 ```
 - "2025.07.20_14-30-20.zip" *House is done!*
@@ -47,7 +47,7 @@ Clicking on `"2025.07.20_00-00-00.zip"` will auto suggest: `/backup info "2025.0
 ## `info <name>`
 Get information about a backup. Clicking on `[Copy to clipboard]` will copy the information in the [configured format](##) to the clipboard. 
 
-#### Example
+### Example
 `/backup info "2025.07.20_14-30-20.zip"` outputs:
 ```
 Backup "2025.07.20_14-30-20.zip" (manual)
@@ -88,5 +88,5 @@ Start a cleanup procedure (deletes all old backups according to the config).
 ## `delete <name>`
 Delete a backup.
 
-#### Example
+### Example
 `/backup delete "2025.07.20_14-30-20.zip"`
