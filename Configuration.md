@@ -16,7 +16,7 @@ files:
 ## `path`
 - default: `"./backup"`
 
-Path to the folder where backup files should be saved. This can be both, an absolute or relative path to the game folder. If no absolute path is specified, it defaults to the current working directory, aka. to the directory where the `server.jar` sits in.
+Path to the directory where backup files should be saved. This can be both, an absolute or relative path to the game folder. If no absolute path is specified, it defaults to the current working directory, aka. to the directory where the `server.jar` sits in.
 
 <br>
 
